@@ -7,6 +7,7 @@ int main() {
 
     area = 3.14159 * radius * radius;
 
-    printf("Area of the circle is: %.2f\n", area);
+    printf("Area of the circle is: %.1f\n", area);
     return 0;
+    
 }
